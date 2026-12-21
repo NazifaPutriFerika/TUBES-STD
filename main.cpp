@@ -1,7 +1,10 @@
-#include <iostream>
-using namespace std;
+#include "tubes.h"
 
-int mainn(){
-  cout << "Hello" << endl;
-  return 0
+int main() {
+    List L;
+    createList(L);
+    insertFirst(L, 10);
+    insertFirst(L, 20);
+    printList(L);
+    return 0;
 }
