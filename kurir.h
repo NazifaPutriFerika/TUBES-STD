@@ -1,5 +1,5 @@
-#ifndef TUBES_H
-#define TUBES_H
+#ifndef KURIR_H
+#define KURIR_H
 #include <iostream>
 using namespace std;
 
